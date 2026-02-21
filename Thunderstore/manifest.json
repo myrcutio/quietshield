@@ -1,0 +1,10 @@
+{
+  "name": "QuietShield",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/myrcutio/quietshield",
+  "description": "Silence the constant hum of the shield generator",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2333"
+  ],
+  "tags": ["Mods"]
+}
